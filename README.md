@@ -1,10 +1,11 @@
-# Fusion Local Export — аддон для Autodesk Fusion 360
+# Fusion Local Export — ультимативный аддон для Autodesk Fusion позволяющий использовать все возможности встроенного `ExportManager`.
 
-**Версия:** 1.0.0  
+
+**Версия:** 1.0.1  
 **Платформа:** Autodesk Fusion 360, Windows / macOS  
 **Зависимости:** только API Fusion и стандартная библиотека Python.
 
-Аддон добавляет команду **Local Export** в панели `Solid → Utilities / Scripts and Add-Ins` (расположение зависит от раскладки интерфейса). Он записывает созданные файлы в выбранную локальную папку.
+Аддон добавляет команду **Local Export** в панели `Solid → Utilities / Scripts and Add-Ins`. Он записывает созданные файлы в выбранную локальную папку.
 
 ## Поддерживаемые форматы
 
