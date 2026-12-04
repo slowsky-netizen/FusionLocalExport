@@ -1,4 +1,4 @@
-# Fusion Local Export — ультимативный аддон для Autodesk Fusion позволяющий использовать все возможности встроенного `ExportManager`.
+# Fusion Local Export — ультимативный аддон для Autodesk Fusion позволяющий использовать все возможности встроенного ExportManager.
 
 
 **Версия:** 1.0.1  
